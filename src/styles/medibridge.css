@@ -1,0 +1,32 @@
+/* MediBridge Design Tokens */
+:root {
+  /* Colors */
+  --mb-primary: #2E75B6;
+  --mb-primary-hover: #245F94;
+  --mb-accent: #D5E8F0;
+  --mb-surface: #F4F7FB;
+  --mb-surface-card: #FFFFFF;
+  --mb-border: #E5E7EB;
+  --mb-text: #1F2937;
+  --mb-text-muted: #6B7280;
+  --mb-danger: #DC2626;
+  --mb-success: #16A34A;
+  --mb-warning: #F59E0B;
+
+  /* Radius */
+  --mb-radius-card: 12px;
+  --mb-radius-button: 8px;
+  --mb-radius-badge: 999px;
+
+  /* Typography */
+  --mb-font-family: 'Inter', system-ui, sans-serif;
+  --mb-base-size: 14px;
+
+  /* Layout */
+  --mb-sidebar-width: 240px;
+}
+
+body {
+  font-family: var(--mb-font-family);
+  font-size: var(--mb-base-size);
+}
